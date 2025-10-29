@@ -1,0 +1,21 @@
+[
+  { "name": "Kyiv", "x": 300, "y": 100 },
+  { "name": "Chernihiv", "x": 350, "y": 50 },
+  { "name": "Sumy", "x": 450, "y": 120 },
+
+  { "name": "Lviv", "x": 100, "y": 350 },
+  { "name": "Ternopil", "x": 180, "y": 300 },
+  { "name": "Uzhhorod", "x": 50, "y": 400 },
+
+  { "name": "Odesa", "x": 400, "y": 550 },
+  { "name": "Mykolaiv", "x": 480, "y": 500 },
+  { "name": "Kherson", "x": 550, "y": 580 },
+
+  { "name": "Kharkiv", "x": 650, "y": 200 },
+  { "name": "Dnipro", "x": 580, "y": 350 },
+  { "name": "Zaporizhzhia", "x": 620, "y": 420 },
+
+  { "name": "Poltava", "x": 480, "y": 250 },
+  { "name": "Vinnytsia", "x": 250, "y": 450 },
+  { "name": "Cherkasy", "x": 380, "y": 300 }
+]
