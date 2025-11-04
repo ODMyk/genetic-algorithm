@@ -1,6 +1,7 @@
 import { group, text } from "@clack/prompts";
 
-import { DEFAULT_CONFIG, type BaseConfig } from "../domain";
+import { DEFAULT_CONFIG } from "../constants/baseConfig";
+import { type BaseConfig } from "../domain";
 
 import { TextValidation } from "./TextValidation";
 import { wrapToNumber } from "./wrapToNumber";
